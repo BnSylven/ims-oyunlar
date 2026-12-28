@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="910" height="500" viewBox="0 0 910 500">
+  <defs>
+    <radialGradient id="zemin" cx="50%" cy="40%" r="70%"><stop offset="0" stop-color="#27406e"/><stop offset="1" stop-color="#0c1426"/></radialGradient>
+    <linearGradient id="altin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd27a"/><stop offset="1" stop-color="#f2761d"/></linearGradient>
+    <linearGradient id="celik" x1="0" y1="0" x2="1" y2="0"><stop offset=".5" stop-color="#f4f8ff"/><stop offset=".5" stop-color="#a9bcdd"/></linearGradient>
+  </defs>
+  <rect width="910" height="500" fill="url(#zemin)"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity=".07" stroke-width="3">
+    <circle cx="455" cy="185" r="190"/><circle cx="455" cy="185" r="250"/><circle cx="455" cy="185" r="320"/>
+  </g>
+  <g transform="translate(455 185) scale(.9)">
+    <rect x="-160" y="-160" width="320" height="320" rx="72" fill="#131f3a" stroke="url(#altin)" stroke-width="10"/>
+    <path d="M0 -118 L102 -82 V8 C102 66 60 102 0 126 C-60 102 -102 66 -102 8 V-82 Z" fill="url(#altin)"/>
+    <path d="M0 -96 L82 -67 V8 C82 52 49 82 0 103 C-49 82 -82 52 -82 8 V-67 Z" fill="#1a2b50"/>
+    <g id="kilic">
+      <path d="M0 -142 L17 -112 V44 H-17 V-112 Z" fill="url(#celik)"/>
+      <rect x="-50" y="44" width="100" height="18" rx="9" fill="url(#altin)"/>
+      <rect x="-10" y="62" width="20" height="50" fill="#8a4a1c"/>
+      <circle cx="0" cy="123" r="15" fill="url(#altin)"/>
+    </g>
+  </g>
+</svg>
