@@ -15,7 +15,8 @@
         "tur": "zip",
         "sha256": "2281d482a3ce6eb6d22fa3e829027b3b38f72a9909d969b40b2545566e059dd3",
         "calistir": "Arena.exe"
-      }
+      },
+      "online": true
     }
   ]
 }
