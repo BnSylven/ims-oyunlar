@@ -6,14 +6,14 @@
       "ad": "Arena",
       "tur": "Kahramanlı battle royale",
       "kisaAciklama": "Kahramanını seç, yeteneklerini kullan ve bu battle royale mücadelesinde son hayatta kalan sen ol.",
-      "surum": "0.23 Alpha",
-      "boyut": 56404463,
+      "surum": "0.24 Alpha",
+      "boyut": 56403888,
       "kapak": "kapak/arena.svg",
       "degisiklik": "Windows sürümü.",
       "dosya": {
-        "url": "https://github.com/BnSylven/ims-oyunlar/releases/download/arena-0.23-alpha/Arena.zip",
+        "url": "https://github.com/BnSylven/ims-oyunlar/releases/download/arena-0.24-alpha/Arena.zip",
         "tur": "zip",
-        "sha256": "a5ae734e5ce20763a19f9ac8b32a028eae526a7c571686d9a996ce9612a686ec",
+        "sha256": "9f1ce8ab1b3029f9c9abd7de64016a56762b37494b65bc26dc15c965635ebc32",
         "calistir": "Arena.exe"
       },
       "online": true
