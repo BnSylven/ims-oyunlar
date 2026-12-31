@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="910" height="500" viewBox="0 0 910 500">
+  <defs>
+    <radialGradient id="zemin" cx="50%" cy="40%" r="70%"><stop offset="0" stop-color="#2f6f9f"/><stop offset="1" stop-color="#0b1d33"/></radialGradient>
+    <radialGradient id="kar" cx="38%" cy="32%" r="75%"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#a9c8e8"/></radialGradient>
+  </defs>
+  <rect width="910" height="500" fill="url(#zemin)"/>
+  <g fill="#ffffff" fill-opacity=".35">
+    <circle cx="120" cy="90" r="6"/><circle cx="220" cy="300" r="4"/><circle cx="330" cy="70" r="5"/><circle cx="690" cy="110" r="7"/><circle cx="790" cy="270" r="5"/><circle cx="610" cy="360" r="4"/><circle cx="90" cy="400" r="5"/><circle cx="840" cy="70" r="4"/>
+  </g>
+  <path d="M190 330 Q330 110 520 190" fill="none" stroke="#ffffff" stroke-opacity=".5" stroke-width="12" stroke-linecap="round" stroke-dasharray="2 34"/>
+  <circle cx="575" cy="225" r="105" fill="url(#kar)"/>
+  <path d="M0 440 Q230 385 455 430 T910 420 V500 H0 Z" fill="#eaf4ff"/>
+</svg>
