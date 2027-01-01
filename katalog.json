@@ -23,15 +23,15 @@
       "ad": "Snowwars",
       "tur": "Fizikli kartopu savaşı",
       "kisaAciklama": "Yerden kar al, yuvarla ve fırlat. Kartopunun düşüşünü sen hesapla, siperini iyi seç.",
-      "surum": "0.7 Alpha",
-      "boyut": 47070183,
+      "surum": "0.8 Alpha",
+      "boyut": 47086569,
       "kapak": "kapak/snowwars.svg",
       "degisiklik": "İlk oynanabilir taslak (Windows).",
       "online": true,
       "dosya": {
-        "url": "https://github.com/BnSylven/ims-oyunlar/releases/download/snowwars-0.7-alpha/Snowwars.zip",
+        "url": "https://github.com/BnSylven/ims-oyunlar/releases/download/snowwars-0.8-alpha/Snowwars.zip",
         "tur": "zip",
-        "sha256": "1d1700d0fa9ca66d6ba6fa5697c84a6c9457a0ed02203ccd2523820e28a3e633",
+        "sha256": "a08f93602441ab757b6033a452601d323f814115398d91be0dce085dab353ac0",
         "calistir": "Snowwars.exe"
       }
     }
